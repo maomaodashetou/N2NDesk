@@ -25,7 +25,7 @@
 
 N2NDesk 是一款面向 Android 的私有远程控制应用，把 **RustDesk LAN-only 分支**与 **hin2n（N2N P2P VPN）** 整合进同一个 APK：设备加入自建的 N2N 虚拟局域网后即可按虚拟 IP 直接互连，不依赖第三方云中转、不需要公网端口映射。界面按 Apple 风格重新设计，浅色 / 深色主题跟随系统。
 
-> 项目基于 [tyaro/rustdesk-lan](https://github.com/tyaro/rustdesk-lan)（RustDesk 1.5.x LAN-only 分支）深度定制，并集成 [hin2n](https://github.com/switchy/hin2n) 原生库与 VPN 服务。
+> 项目基于 [tyaro/rustdesk-lan](https://github.com/tyaro/rustdesk-lan)（RustDesk 1.5.x LAN-only 分支）深度定制，并集成 [hin2n](https://github.com/switch-iot/hin2n) 原生库与 VPN 服务。
 
 ### 功能特性
 
@@ -149,7 +149,7 @@ flutter build apk --release --target-platform android-arm64
 
 - [RustDesk](https://github.com/rustdesk/rustdesk) — 远程桌面核心（AGPL-3.0）
 - [tyaro/rustdesk-lan](https://github.com/tyaro/rustdesk-lan) 与 [tyaro/hbb_common](https://github.com/tyaro/hbb_common) — LAN-only 分支与基础库
-- [switchy/hin2n](https://github.com/switchy/hin2n) — N2N 虚拟局域网实现（原生库与服务适配）
+- [switch-iot/hin2n](https://github.com/switch-iot/hin2n) — N2N 虚拟局域网实现（原生库与服务适配）
 - [Flutter](https://flutter.dev) — 跨平台界面框架
 
 依 AGPL-3.0 要求，任何修改并分发本项目的衍生作品同样需要以 AGPL-3.0 开源，并保留原作者署名与许可声明。
@@ -164,7 +164,7 @@ flutter build apk --release --target-platform android-arm64
 
 N2NDesk is a private remote-control app for Android that packs the **RustDesk LAN-only fork** and **hin2n (N2N P2P VPN)** into a single APK. Once devices join your self-hosted N2N virtual LAN, they connect directly by virtual IP — no third-party relay, no cloud account, and no public port forwarding. The UI follows an Apple-style design with automatic light / dark theme.
 
-> Built on top of [tyaro/rustdesk-lan](https://github.com/tyaro/rustdesk-lan) (RustDesk 1.5.x LAN-only fork) and integrated with [hin2n](https://github.com/switchy/hin2n) native libraries and VPN service.
+> Built on top of [tyaro/rustdesk-lan](https://github.com/tyaro/rustdesk-lan) (RustDesk 1.5.x LAN-only fork) and integrated with [hin2n](https://github.com/switch-iot/hin2n) native libraries and VPN service.
 
 ### Features
 
@@ -244,7 +244,7 @@ Released under the **AGPL-3.0** license (see [LICENSE](LICENSE)). With thanks to
 
 - [RustDesk](https://github.com/rustdesk/rustdesk) — remote desktop core (AGPL-3.0)
 - [tyaro/rustdesk-lan](https://github.com/tyaro/rustdesk-lan) & [tyaro/hbb_common](https://github.com/tyaro/hbb_common) — LAN-only fork and core libraries
-- [switchy/hin2n](https://github.com/switchy/hin2n) — N2N virtual LAN implementation (native libraries and service adapter)
+- [switch-iot/hin2n](https://github.com/switch-iot/hin2n) — N2N virtual LAN implementation (native libraries and service adapter)
 - [Flutter](https://flutter.dev) — cross-platform UI toolkit
 
 Under AGPL-3.0, any modified and distributed derivative work must also be open-sourced under AGPL-3.0 with original attribution and license notices preserved.

@@ -1,0 +1,57 @@
+# ===== Build outputs =====
+/target/
+/build/
+/flutter/build/
+/flutter/.dart_tool/
+/flutter/android/.gradle/
+/flutter/android/.kotlin/
+/flutter/android/build/
+/flutter/android/app/build/
+/flutter/android/local.properties
+/flutter/.flutter-plugins
+/flutter/.flutter-plugins-dependencies
+/flutter/lib/generated_bridge.dart
+/flutter/lib/generated_bridge.freezed.dart
+/flutter/lib/generated_plugin_registrant.dart
+/flutter/linux/flutter/ephemeral/
+/flutter/windows/flutter/ephemeral/
+/flutter/ios/Flutter/ephemeral/
+/flutter/macos/Flutter/ephemeral/
+/flutter/linux/flutter/generated_*
+/flutter/windows/flutter/generated_*
+/flutter/macos/Flutter/GeneratedPluginRegistrant.swift
+logs/
+*.iml
+*.class
+*.log
+*.pyc
+__pycache__/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# ===== Signing materials & secrets (never commit) =====
+*.keystore
+*.jks
+key.properties
+*.pem
+*.p12
+cert.pfx
+.env
+
+# ===== Generated native build artifacts =====
+/flutter/android/app/src/main/jniLibs/arm64-v8a/librustdesk.so
+/flutter/android/app/src/main/jniLibs/arm64-v8a/libc++_shared.so
+
+# ===== Local distribution / legacy packaging (not part of the source repo) =====
+/dist/
+/backup/
+/vendor/
+/app/
+/tools/
+/icon_candidates/
+/ui_preview/
+/build.ps1
+/icon_preview*.png
+/N2NDesk.keystore

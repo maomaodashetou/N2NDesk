@@ -1,0 +1,16 @@
+# Copy this file to key.properties and fill in your own release keystore.
+# key.properties is git-ignored; never commit real passwords or keystore files.
+#
+# Example:
+#   storePassword=your-store-password
+#   keyPassword=your-key-password
+#   keyAlias=your-key-alias
+#   storeFile=/absolute/path/to/your-release.keystore
+#
+# If key.properties (or the keystore file) is missing, Flutter builds an
+# unsigned release APK instead of failing.
+
+storePassword=
+keyPassword=
+keyAlias=
+storeFile=

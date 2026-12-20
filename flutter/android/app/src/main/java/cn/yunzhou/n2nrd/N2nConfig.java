@@ -75,7 +75,7 @@ public final class N2nConfig {
             return "社区名称长度不能超过 15 个字符";
         }
         if (ip == null || !checkIPv4(ip.trim())) {
-            return "本机虚拟 IP 格式不正确，例如 10.30.43.253";
+            return "本机虚拟 IP 格式不正确，例如 10.10.0.10";
         }
         if (!checkMask(netmask == null ? "" : netmask.trim())) {
             return "子网掩码格式不正确，例如 255.255.255.0";

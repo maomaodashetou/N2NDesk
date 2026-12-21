@@ -1,4 +1,4 @@
-package cn.yunzhou.n2nrd;
+package com.n2ndesk.n2nrd;
 
 import android.app.Activity;
 import android.app.AlertDialog;
@@ -67,7 +67,7 @@ public class N2nPage extends LinearLayout {
     private static final int C_DOT_WARN = 0xFFFF9F0A;
     private static final int C_DOT_ERR = 0xFFE53935;
 
-    private static final String ACTION_STATUS = "cn.yunzhou.n2nrd.N2N_STATUS";
+    private static final String ACTION_STATUS = "com.n2ndesk.n2nrd.N2N_STATUS";
     private static final String[] ENC_MODES = {"Twofish", "AES-CBC", "ChaCha20", "Speck-CTR"};
 
     private final Activity act;

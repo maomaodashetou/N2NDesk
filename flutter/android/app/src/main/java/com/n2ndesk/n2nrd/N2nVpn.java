@@ -1,4 +1,4 @@
-package cn.yunzhou.n2nrd;
+package com.n2ndesk.n2nrd;
 
 import android.content.Context;
 import android.content.Intent;
@@ -14,7 +14,7 @@ public final class N2nVpn {
     public static void start(Context ctx, N2nConfig cfg) {
         Intent i = new Intent();
         i.setClassName(ctx, "wang.switchy.hin2n.service.N2NService");
-        i.setAction("cn.yunzhou.n2nrd.N2N_START");
+        i.setAction("com.n2ndesk.n2nrd.N2N_START");
         i.putExtra("supernode", cfg.supernode);
         i.putExtra("backup", cfg.backupSupernode);
         i.putExtra("community", cfg.community);
@@ -35,7 +35,7 @@ public final class N2nVpn {
     public static void stop(Context ctx) {
         Intent i = new Intent();
         i.setClassName(ctx, "wang.switchy.hin2n.service.N2NService");
-        i.setAction("cn.yunzhou.n2nrd.N2N_STOP");
+        i.setAction("com.n2ndesk.n2nrd.N2N_STOP");
         ctx.startService(i);
     }
 

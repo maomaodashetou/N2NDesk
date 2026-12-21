@@ -1,4 +1,4 @@
-package cn.yunzhou.n2nrd;
+package com.n2ndesk.n2nrd;
 
 import android.content.Context;
 import android.content.SharedPreferences;

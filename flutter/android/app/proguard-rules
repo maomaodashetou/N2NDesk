@@ -8,4 +8,4 @@
 # Keep N2N JNI classes: libedge_jni.so accesses EdgeCmd/EdgeStatus fields via JNI GetFieldID
 -keep class wang.switchy.hin2n.model.** { *; }
 -keep class wang.switchy.hin2n.service.N2NService { *; }
--keep class cn.yunzhou.n2nrd.** { *; }
+-keep class com.n2ndesk.n2nrd.** { *; }

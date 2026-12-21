@@ -122,7 +122,7 @@ flutter build apk --release --target-platform android-arm64
 │   └── android/                 # Kotlin / Java 原生层
 │       └── app/src/main/
 │           ├── kotlin/com/carriez/rustdesk_lan/   # MainService、InputService、N2nBridge 等
-│           ├── java/cn/yunzhou/n2nrd/             # N2N 配置、悬浮球、VPN 入口
+│           ├── java/com/n2ndesk/n2nrd/             # N2N 配置、悬浮球、VPN 入口
 │           ├── java/wang/switchy/hin2n/           # hin2n 服务适配
 │           └── jniLibs/arm64-v8a/                 # hin2n 原生库
 ├── src/                         # Rust 核心（LAN-only 改造：直连、N2N 直连地址等）
@@ -135,7 +135,7 @@ flutter build apk --release --target-platform android-arm64
 
 ### 相对上游的主要改动
 
-- 品牌与包名独立为 **N2NDesk**（`com.yunzhou.n2ndesk`），重绘应用图标与全套界面图标；
+- 品牌与包名独立为 **N2NDesk**（`com.n2ndesk.app`），重绘应用图标与全套界面图标；
 - 移除公网中转 / 打洞、云端 API、聊天、更新检查、服务器设置等模块，仅保留直连与 N2N 虚拟网络路径；
 - 集成 hin2n 原生库、`N2NService` / `N2nBridge` / `N2nConfig`，在 Flutter 侧新增 N2N 页面与校验逻辑；
 - 新增固定密码策略：未设置固定密码时禁止启动共享服务，校验失败回滚开关状态；
@@ -231,7 +231,7 @@ flutter build apk --release --target-platform android-arm64
 
 ### Differences from upstream
 
-- Rebranded as **N2NDesk** (`com.yunzhou.n2ndesk`) with a redesigned icon set.
+- Rebranded as **N2NDesk** (`com.n2ndesk.app`) with a redesigned icon set.
 - Removed public relay / NAT punching, cloud APIs, chat, update checker and server settings; direct and N2N connections only.
 - Integrated hin2n native libraries, `N2NService`, `N2nBridge` and `N2nConfig`, plus a dedicated N2N page with validation.
 - Added the fixed-password policy (sharing cannot start until it is set, failed validation rolls back the switch).

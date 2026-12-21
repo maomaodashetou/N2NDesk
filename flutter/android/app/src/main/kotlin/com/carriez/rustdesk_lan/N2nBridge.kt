@@ -3,8 +3,8 @@ package com.carriez.rustdesk_lan
 import android.app.Activity
 import android.net.VpnService
 import android.util.Log
-import cn.yunzhou.n2nrd.N2nConfig
-import cn.yunzhou.n2nrd.N2nVpn
+import com.n2ndesk.n2nrd.N2nConfig
+import com.n2ndesk.n2nrd.N2nVpn
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodCall
 import io.flutter.plugin.common.MethodChannel

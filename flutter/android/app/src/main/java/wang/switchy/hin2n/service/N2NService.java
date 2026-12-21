@@ -30,9 +30,9 @@ import wang.switchy.hin2n.model.EdgeStatus;
 public class N2NService extends VpnService {
     private static final String TAG = "N2nService";
 
-    public static final String ACTION_START = "cn.yunzhou.n2nrd.N2N_START";
-    public static final String ACTION_STOP = "cn.yunzhou.n2nrd.N2N_STOP";
-    public static final String ACTION_STATUS = "cn.yunzhou.n2nrd.N2N_STATUS";
+    public static final String ACTION_START = "com.n2ndesk.n2nrd.N2N_START";
+    public static final String ACTION_STOP = "com.n2ndesk.n2nrd.N2N_STOP";
+    public static final String ACTION_STATUS = "com.n2ndesk.n2nrd.N2N_STATUS";
     public static final String EXTRA_STATUS = "status";
 
     /** 最近一次状态（DISCONNECT / CONNECTING / CONNECTED / SUPERNODE_DISCONNECT / FAILED）。 */

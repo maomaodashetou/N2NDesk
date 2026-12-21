@@ -1,4 +1,4 @@
-package cn.yunzhou.n2nrd;
+package com.n2ndesk.n2nrd;
 
 import android.app.Activity;
 import android.content.Context;

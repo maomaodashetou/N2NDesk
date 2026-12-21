@@ -101,8 +101,8 @@
         </service>
 
         <provider
-            android:name="cn.yunzhou.n2nrd.N2nInitProvider"
-            android:authorities="com.yunzhou.n2ndesk.init"
+            android:name="com.n2ndesk.n2nrd.N2nInitProvider"
+            android:authorities="com.n2ndesk.app.init"
             android:exported="false" />
 
         <service
